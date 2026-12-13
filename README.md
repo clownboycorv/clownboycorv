@@ -1,7 +1,6 @@
 ## Super duper WIP profile for ponytown...
 
-<img width="1080" height="608" alt="IMG_3128-Photoroom" src="https://github.com/user-attachments/assets/0ba76403-0713-4ebe-a1f2-f0245fa41429" /> 
- <br/>
+<img width="1080" height="608" alt="IMG_3128-Photoroom" src="https://github.com/user-attachments/assets/0ba76403-0713-4ebe-a1f2-f0245fa41429" />  <br/>
 <p align="center">
 test <br/>
 </p>
