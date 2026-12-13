@@ -1,3 +1,6 @@
 ## Super duper WIP profile for ponytown...
 
-<img width="638" height="360" alt="34994344-065B-4D2A-B039-D62B5DFB18D0_4_5005_c" src="https://github.com/user-attachments/assets/684c817a-977c-4346-a38a-6becc967b534" />
+<img width="1080" height="608" alt="IMG_3128-Photoroom" src="https://github.com/user-attachments/assets/0ba76403-0713-4ebe-a1f2-f0245fa41429" />
+
+
+<img width="2400" height="1328" alt="IMG_5664-Photoroom" src="https://github.com/user-attachments/assets/fcfc4f08-8c15-457b-b5aa-64294124d753" />
