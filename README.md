@@ -15,6 +15,9 @@
 ❀࿐ generally w2i, as we're often offtab or busy. we might take a few moments to respond <br/>
 </p>
 <p align="center">
+❀࿐ int with us before friend requesting, please <br/>
+</p>
+<p align="center">
 ❀࿐ many of us are alterhuman and/or queer <br/>
 </p>
 <p align="center">
