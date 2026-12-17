@@ -9,7 +9,7 @@
 ❀࿐ call us corv, aspen, or our pony's name <br/>
 </p>
 <p align="center">
-❀࿐ c+h welcome unless our name has dni or anything similar in it <br/>
+❀࿐ c+h encouraged unless our name has dni or anything similar in it <br/>
 </p>
 <p align="center">
 ❀࿐ generally w2i, as we're often offtab or busy. we might take a few moments to respond <br/>
