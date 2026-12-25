@@ -18,7 +18,7 @@
 ❀࿐ int with us before friend requesting, please <br/>
 </p>
 <p align="center">
-❀࿐ many of us are alterhuman and/or queer <br/>
+❀࿐ we're very nice i promise! don't be afraid to interact <3 <br/>
 </p>
 <p align="center">
 ❀࿐ please do not bring syscourse into conversations <br/>
