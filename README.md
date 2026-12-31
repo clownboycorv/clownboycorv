@@ -10,7 +10,7 @@
 𖤓࿐ call us corv, bob, or our pony's name <br/>
 </p>
 <p align="center">
-𖤓࿐ c+h encouraged unless our name has dni or anything similar in it <br/>
+𖤓࿐ c+h encouraged unless our name has dni or anything similar in it, but try not to cover us <br/>
 </p>
 <p align="center">
 𖤓࿐ generally w2i, as we're often offtab or busy. we might take a few moments to respond <br/>
